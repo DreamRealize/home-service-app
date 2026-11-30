@@ -1,26 +1,151 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Arkadia design tokens — Warm modernism, built with precision.
+ * Palet hangat berbasis paper/sand/ink dengan aksen clay dan forest.
+ */
+@theme static {
+  --color-ink: #0f1915;
+  --color-forest: #1e3a2f;
+  --color-moss: #5e7a67;
+  --color-sand: #efe8da;
+  --color-paper: #faf8f3;
+  --color-clay: #c9622f;
+  --color-clay-soft: #e8a57f;
+  --color-paper-muted: #e6e1d5;
+  --color-stone: #7c8279;
+  --color-line: #d9d1c0;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Alias semantik untuk konsistensi komponen */
+  --color-background: #faf8f3;
+  --color-foreground: #0f1915;
+  --color-surface: #efe8da;
+  --color-accent: #c9622f;
+  --color-muted: #7c8279;
+  --color-border: #d9d1c0;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --radius-sm: 0.5rem;
+  --radius-swatch: 1rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 2rem;
+  --radius-pill: 9999px;
+
+  --container-site: 90rem;
+
+  --animate-hero-reveal: hero-reveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-hero-settle: hero-settle 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes hero-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes hero-settle {
+    from {
+      transform: scale(1.04);
+    }
+    to {
+      transform: scale(1);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --font-display: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Skala tipografi: Display, Hero, H1, H2, H3, Body L, Body, Caption, Eyebrow. */
+@utility type-display {
+  @apply font-display font-normal;
+  font-size: clamp(3rem, 8.33vw, 7.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+@utility type-hero {
+  @apply font-display font-normal;
+  font-size: clamp(2.875rem, 6.67vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+@utility type-h1 {
+  @apply font-display font-normal;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+}
+
+@utility type-h2 {
+  @apply font-display font-normal;
+  font-size: clamp(2rem, 3.33vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+@utility type-h3 {
+  @apply font-sans font-semibold;
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+@utility type-body-lg {
+  @apply font-sans text-lg font-normal;
+  line-height: 1.6;
+}
+
+@utility type-body {
+  @apply font-sans text-base font-normal;
+  line-height: 1.6;
+}
+
+@utility type-caption {
+  @apply font-sans text-[0.8125rem] font-normal;
+  line-height: 1.4;
+}
+
+@utility type-eyebrow {
+  @apply font-sans text-xs font-bold uppercase;
+  line-height: 1.4;
+  letter-spacing: 0.167em;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background: var(--color-clay);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-clay);
+    outline-offset: 3px;
+  }
+
+  input,
+  textarea {
+    caret-color: var(--color-clay);
+  }
 }

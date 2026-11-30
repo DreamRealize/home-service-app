@@ -1,0 +1,43 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Arkadia — Kembali ke beranda" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - text: Arkadia*
+        - navigation "Navigasi utama" [ref=e6]:
+          - link "Layanan" [ref=e7] [cursor=pointer]:
+            - /url: /#layanan
+          - link "Proyek" [ref=e8] [cursor=pointer]:
+            - /url: /#proyek
+          - link "Proses" [ref=e9] [cursor=pointer]:
+            - /url: /#proses
+          - link "Tentang" [ref=e10] [cursor=pointer]:
+            - /url: /#tentang
+          - link "Kontak" [ref=e11] [cursor=pointer]:
+            - /url: /#kontak
+        - link "Mulai Proyek" [ref=e12] [cursor=pointer]:
+          - /url: /#kontak
+    - main [ref=e17]:
+      - region "Rumah impian, dirancang & dibangun dengan presisi." [ref=e18]:
+        - img "Villa modern Arkadia dengan beton ekspos, fasad kayu hangat, dan kolam renang infinity saat senja" [ref=e19]
+        - generic [aria-hidden]:
+          - generic: Home
+        - generic:
+          - generic:
+            - paragraph: Ruang hidup,Ruang bernapas.
+            - paragraph: 120+ Proyek terselesaikan
+        - generic [ref=e21]:
+          - paragraph [ref=e22]: STUDIO ARSITEKTUR · DESAIN · BANGUN
+          - heading "Rumah impian, dirancang & dibangun dengan presisi." [level=1] [ref=e23]:
+            - generic [ref=e24]: Rumah impian,
+            - generic [ref=e25]: dirancang & dibangun
+            - generic [ref=e26]: dengan presisi.
+          - generic [ref=e27]:
+            - paragraph [ref=e28]: Dari konsep, gambar kerja, hingga serah terima kunci — satu tim untuk hunian, villa, dan properti komersial Anda.
+            - generic [ref=e29]:
+              - link "Konsultasi Gratis" [ref=e30] [cursor=pointer]:
+                - /url: /#kontak
+              - link "Lihat Proyek" [ref=e35] [cursor=pointer]:
+                - /url: /#proyek
+  - alert [ref=e37]

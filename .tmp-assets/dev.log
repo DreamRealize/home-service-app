@@ -1,0 +1,69 @@
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:4311
+- Network:       http://192.168.130.177:4311
+✓ Ready in 252ms
+✓ Running next.config.ts took 93ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+ GET / 200 in 187ms (next.js: 63ms, application-code: 124ms)
+ GET / 200 in 44ms (next.js: 1.9ms, application-code: 42ms)
+✓ Compiled in 94ms
+ GET / 200 in 51ms (next.js: 3ms, application-code: 48ms)
+ GET / 200 in 32ms (next.js: 1.0ms, application-code: 31ms)
+✓ Compiled in 26ms
+ GET / 200 in 22ms (next.js: 1.8ms, application-code: 20ms)
+✓ Compiled in 10ms
+ GET / 200 in 30ms (next.js: 3ms, application-code: 28ms)
+✓ Compiled in 63ms
+✓ Compiled in 288ms
+⨯ TypeError: Cannot read properties of undefined (reading 'src')
+    at TypeBehindHero (src/features/landing/HeroSection.tsx:52:34)
+  50 |       {/* Layer 3 — house cut-out that occludes the oversized word. */}
+  51 |       <Image
+> 52 |         src={content.imageCutout.src}
+     |                                  ^
+  53 |         alt=""
+  54 |         aria-hidden
+  55 |         fill {
+  digest: '4110418961'
+}
+ GET / 200 in 62ms (next.js: 16ms, application-code: 46ms)
+[browser] Uncaught TypeError: Cannot read properties of undefined (reading 'src')
+    at TypeBehindHero (src/features/landing/HeroSection.tsx:52:34)
+  50 |       {/* Layer 3 — house cut-out that occludes the oversized word. */}
+  51 |       <Image
+> 52 |         src={content.imageCutout.src}
+     |                                  ^
+  53 |         alt=""
+  54 |         aria-hidden
+  55 |         fill
+✓ Compiled in 103ms
+ GET / 200 in 92ms (next.js: 7ms, application-code: 84ms)
+✓ Compiled in 120ms
+⨯ TypeError: Cannot read properties of undefined (reading 'src')
+    at TypeBehindHero (src/features/landing/HeroSection.tsx:52:34)
+  50 |       {/* Layer 3 — house cut-out that occludes the oversized word. */}
+  51 |       <Image
+> 52 |         src={content.imageCutout.src}
+     |                                  ^
+  53 |         alt=""
+  54 |         aria-hidden
+  55 |         fill {
+  digest: '4110418961'
+}
+ GET / 200 in 106ms (next.js: 19ms, application-code: 87ms)
+[browser] Uncaught TypeError: Cannot read properties of undefined (reading 'src')
+    at TypeBehindHero (src/features/landing/HeroSection.tsx:52:34)
+  50 |       {/* Layer 3 — house cut-out that occludes the oversized word. */}
+  51 |       <Image
+> 52 |         src={content.imageCutout.src}
+     |                                  ^
+  53 |         alt=""
+  54 |         aria-hidden
+  55 |         fill
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 249ms
+ GET / 200 in 48ms (next.js: 4ms, application-code: 44ms)
