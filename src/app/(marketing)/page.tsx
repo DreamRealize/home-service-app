@@ -1,5 +1,6 @@
 import { AboutSection } from "@/features/landing/AboutSection";
 import { HeroSection } from "@/features/landing/HeroSection";
+import { HouseStylesSection } from "@/features/landing/HouseStylesSection";
 import { ServicesSection } from "@/features/landing/ServicesSection";
 import { StatsSection } from "@/features/landing/StatsSection";
 
@@ -10,6 +11,7 @@ export default function HomePage() {
       <StatsSection />
       <AboutSection />
       <ServicesSection />
+      <HouseStylesSection />
     </>
   );
 }
