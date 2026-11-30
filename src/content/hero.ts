@@ -19,4 +19,8 @@ export const heroContent = {
     src: "/images/hero-villa.png",
     alt: "Villa modern Arkadia dengan beton ekspos, fasad kayu hangat, dan kolam renang infinity saat senja",
   },
+  sketchImage: {
+    src: "/images/hero-villa-sketch.png",
+    alt: "Sketsa arsitektur villa modern Arkadia dengan garis tinta halus di atas kertas gambar hangat",
+  },
 } as const;

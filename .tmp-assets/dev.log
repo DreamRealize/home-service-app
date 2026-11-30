@@ -67,3 +67,16 @@
 ⚠ Fast Refresh had to perform a full reload due to a runtime error.
 ✓ Compiled in 249ms
  GET / 200 in 48ms (next.js: 4ms, application-code: 44ms)
+✓ Compiled in 293ms
+✓ Compiled in 124ms
+✓ Compiled in 74ms
+ GET / 200 in 71ms (next.js: 15ms, application-code: 56ms)
+ GET / 200 in 58ms (next.js: 3ms, application-code: 55ms)
+✓ Compiled in 586ms
+ GET / 200 in 35ms (next.js: 6ms, application-code: 29ms)
+✓ Compiled in 235ms
+✓ Compiled in 79ms
+✓ Compiled in 11ms
+ GET / 200 in 54ms (next.js: 9ms, application-code: 45ms)
+✓ Compiled in 252ms
+ GET / 200 in 24ms (next.js: 7ms, application-code: 17ms)
