@@ -1,0 +1,16 @@
+# Validasi pesan commit (Conventional Commits)
+commit-msg:
+  jobs:
+    - name: commitlint
+      run: npx --no -- commitlint --edit {1}
+
+# Validasi kode sebelum commit
+pre-commit:
+  jobs:
+    - name: eslint
+      run: npx eslint --fix {staged_files}
+      glob: "*.{js,jsx,ts,tsx,mjs,mts}"
+      stage_fixed: true
+    - name: types
+      run: npm run check:types
+      glob: "*.{ts,tsx}"
