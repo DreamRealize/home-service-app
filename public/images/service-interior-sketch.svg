@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FAF8F3"/>
+  <g stroke="#E5DDD0" stroke-width="1">
+    <path d="M0 120H800M0 240H800M0 360H800M0 480H800"/>
+    <path d="M160 0V600M320 0V600M480 0V600M640 0V600"/>
+  </g>
+  <rect x="28" y="28" width="744" height="544" stroke="#D2C8B6" stroke-width="1"/>
+
+  <!-- One-point architectural interior perspective grid -->
+  <g stroke="#A69E8E" stroke-width="0.85" stroke-dasharray="4 4" opacity="0.65">
+    <line x1="60" y1="84" x2="210" y2="178"/>
+    <line x1="740" y1="84" x2="590" y2="178"/>
+    <line x1="60" y1="514" x2="210" y2="412"/>
+    <line x1="740" y1="514" x2="590" y2="412"/>
+    <line x1="400" y1="295" x2="400" y2="412"/>
+  </g>
+
+  <!-- Back Room Elevation Wall -->
+  <rect x="210" y="178" width="380" height="234" stroke="#0F1915" stroke-width="1.8" fill="#FAF8F3"/>
+  <!-- Side perspective walls & ceiling lines -->
+  <path d="M74 92L210 178M726 92L590 178M74 504L210 412M726 504L590 412" stroke="#0F1915" stroke-width="1.5"/>
+
+  <!-- Coffered timber ceiling ribs -->
+  <g stroke="#8E8678" stroke-width="1" opacity="0.75">
+    <line x1="154" y1="142" x2="646" y2="142"/>
+    <line x1="184" y1="162" x2="616" y2="162"/>
+    <line x1="286" y1="178" x2="220" y2="92"/>
+    <line x1="400" y1="178" x2="400" y2="92"/>
+    <line x1="514" y1="178" x2="580" y2="92"/>
+  </g>
+
+  <!-- Arched Tall Courtyard Window on Back Wall -->
+  <path d="M250 412V256C250 222 276 196 310 196C344 196 370 222 370 256V412Z" stroke="#0F1915" stroke-width="2" fill="#F2EDE3"/>
+  <path d="M262 412V258C262 230 283 208 310 208C337 208 358 230 358 258V412" stroke="#1E3A2F" stroke-width="1.2"/>
+  <line x1="310" y1="208" x2="310" y2="412" stroke="#1E3A2F" stroke-width="1.1"/>
+  <line x1="262" y1="304" x2="358" y2="304" stroke="#1E3A2F" stroke-width="1.1"/>
+  <!-- Soft diagonal daylight shafts -->
+  <path d="M276 268L342 356M294 260L352 338" stroke="#C9622F" stroke-width="0.9" opacity="0.5"/>
+
+  <!-- Bespoke Built-in Shelving & Fluted Credenza (Right side of back wall) -->
+  <rect x="404" y="210" width="156" height="122" stroke="#0F1915" stroke-width="1.4" fill="#FAF8F3"/>
+  <line x1="404" y1="252" x2="560" y2="252" stroke="#0F1915" stroke-width="1.2"/>
+  <line x1="404" y1="292" x2="560" y2="292" stroke="#0F1915" stroke-width="1.2"/>
+  <line x1="482" y1="210" x2="482" y2="252" stroke="#0F1915" stroke-width="1"/>
+  <line x1="454" y1="252" x2="454" y2="292" stroke="#0F1915" stroke-width="1"/>
+  <!-- Ceramic vase sketch on shelf -->
+  <path d="M518 292C514 282 516 272 522 268V260H530V268C536 272 538 282 534 292Z" stroke="#1E3A2F" stroke-width="1.2" fill="#EFE9DC"/>
+  <!-- Fluted Credenza -->
+  <rect x="396" y="346" width="172" height="54" stroke="#0F1915" stroke-width="1.8" fill="#F2EDE3"/>
+  <g stroke="#1E3A2F" stroke-width="0.85" opacity="0.7">
+    <line x1="412" y1="346" x2="412" y2="400"/>
+    <line x1="424" y1="346" x2="424" y2="400"/>
+    <line x1="436" y1="346" x2="436" y2="400"/>
+    <line x1="448" y1="346" x2="448" y2="400"/>
+    <line x1="460" y1="346" x2="460" y2="400"/>
+    <line x1="472" y1="346" x2="472" y2="400"/>
+    <line x1="496" y1="346" x2="496" y2="400"/>
+    <line x1="508" y1="346" x2="508" y2="400"/>
+    <line x1="520" y1="346" x2="520" y2="400"/>
+    <line x1="532" y1="346" x2="532" y2="400"/>
+    <line x1="544" y1="346" x2="544" y2="400"/>
+    <line x1="556" y1="346" x2="556" y2="400"/>
+  </g>
+  <line x1="412" y1="400" x2="412" y2="412" stroke="#0F1915" stroke-width="1.6"/>
+  <line x1="552" y1="400" x2="552" y2="412" stroke="#0F1915" stroke-width="1.6"/>
+
+  <!-- Pendant Lamp -->
+  <line x1="400" y1="142" x2="400" y2="232" stroke="#0F1915" stroke-width="1.3"/>
+  <path d="M368 252C368 236 382 228 400 228C418 228 432 236 432 252Z" stroke="#0F1915" stroke-width="1.8" fill="#FAF8F3"/>
+  <circle cx="400" cy="252" r="5" fill="#C9622F"/>
+
+  <!-- Low Modernist Lounge Sofa & Organic Coffee Table (Foreground) -->
+  <g stroke="#0F1915" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="172" y="388" width="214" height="58" rx="10" fill="#FAF8F3"/>
+    <rect x="184" y="368" width="190" height="30" rx="8" fill="#F5F1E7"/>
+    <rect x="164" y="388" width="22" height="58" rx="6" fill="#EFE9DC"/>
+    <rect x="372" y="388" width="22" height="58" rx="6" fill="#EFE9DC"/>
+    <line x1="278" y1="368" x2="278" y2="446" stroke-width="1.2"/>
+  </g>
+  <!-- Coffee Table -->
+  <ellipse cx="470" cy="454" rx="82" ry="22" stroke="#0F1915" stroke-width="1.8" fill="#FAF8F3"/>
+  <path d="M416 470V492M524 470V492M470 476V496" stroke="#0F1915" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Perspective Rug & Floor Lines -->
+  <path d="M132 492L218 436H582L668 492Z" stroke="#8E8678" stroke-width="1.1" stroke-dasharray="6 4"/>
+
+  <!-- Material Callout Tag -->
+  <g stroke="#C9622F" stroke-width="1.3">
+    <circle cx="472" cy="372" r="4" fill="#C9622F"/>
+    <path d="M476 372L560 406H638"/>
+  </g>
+  <g fill="#C9622F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.8">
+    <text x="644" y="403">JATI SOLID</text>
+    <text x="644" y="417">FINISHING MATTE</text>
+  </g>
+
+  <g fill="#5B554C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">
+    <text x="52" y="64">PERSPEKTIF INTERIOR · RUANG KELUARGA</text>
+    <text x="648" y="64">03 / INTERIOR</text>
+    <text x="52" y="544">PENCAHAYAAN ALAMI + BESPOKE JOINERY</text>
+    <text x="634" y="544">SKALA 1:50</text>
+  </g>
+</svg>
