@@ -6,10 +6,10 @@ export const navigationContent = {
     ariaLabel: "Arkadia — Kembali ke beranda",
   },
   links: [
-    { label: "Layanan", href: "/#layanan" },
-    { label: "Proyek", href: "/#proyek" },
-    { label: "Proses", href: "/#proses" },
     { label: "Tentang", href: "/#tentang" },
+    { label: "Layanan", href: "/#layanan" },
+    { label: "Gaya Rumah", href: "/#gaya-rumah" },
+    { label: "Proyek", href: "/#proyek" },
     { label: "Kontak", href: "/#kontak" },
   ],
   cta: {

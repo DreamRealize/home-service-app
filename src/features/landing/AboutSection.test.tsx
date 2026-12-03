@@ -6,16 +6,13 @@ import { aboutContent } from "@/content/about";
 import { AboutSection } from "./AboutSection";
 
 describe("AboutSection", () => {
-  it("merender eyebrow, judul utama, paragraf narasi, dan lencana studio", () => {
+  it("merender judul utama dan paragraf narasi studio", () => {
     render(<AboutSection />);
 
-    expect(screen.getByText(aboutContent.eyebrow)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: aboutContent.heading.full }),
     ).toBeInTheDocument();
     expect(screen.getByText(aboutContent.body)).toBeInTheDocument();
-    expect(screen.getByText(aboutContent.badge.eyebrow)).toBeInTheDocument();
-    expect(screen.getByText(aboutContent.badge.label)).toBeInTheDocument();
   });
 
   it("merender kedua foto arsitektural, prinsip studio, dan tautan aksi", () => {
@@ -29,7 +26,6 @@ describe("AboutSection", () => {
     ).toBeInTheDocument();
 
     for (const principle of aboutContent.principles) {
-      expect(screen.getByText(principle.index)).toBeInTheDocument();
       expect(
         screen.getByRole("heading", { name: principle.title }),
       ).toBeInTheDocument();

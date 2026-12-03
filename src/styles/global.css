@@ -14,7 +14,7 @@
   --color-clay: #c9622f;
   --color-clay-soft: #e8a57f;
   --color-paper-muted: #e6e1d5;
-  --color-stone: #7c8279;
+  --color-stone: #575e56;
   --color-line: #d9d1c0;
 
   /* Alias semantik untuk konsistensi komponen */
@@ -22,7 +22,7 @@
   --color-foreground: #0f1915;
   --color-surface: #efe8da;
   --color-accent: #c9622f;
-  --color-muted: #7c8279;
+  --color-muted: #575e56;
   --color-border: #d9d1c0;
 
   --radius-sm: 0.5rem;
@@ -33,13 +33,16 @@
 
   --container-site: 90rem;
 
-  --animate-hero-reveal: hero-reveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-hero-settle: hero-settle 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --ease-out-quart: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out-cubic: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --animate-hero-reveal: hero-reveal 0.65s cubic-bezier(0.23, 1, 0.32, 1) both;
+  --animate-hero-settle: hero-settle 1.2s cubic-bezier(0.23, 1, 0.32, 1) both;
 
   @keyframes hero-reveal {
     from {
       opacity: 0;
-      transform: translateY(18px);
+      transform: translateY(14px);
     }
     to {
       opacity: 1;
@@ -123,6 +126,8 @@
 @layer base {
   html {
     color-scheme: light;
+    scrollbar-color: var(--color-line) var(--color-paper);
+    scrollbar-width: thin;
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -133,6 +138,21 @@
 
   body {
     @apply bg-paper font-sans text-ink antialiased;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    text-underline-offset: 0.22em;
   }
 
   ::selection {

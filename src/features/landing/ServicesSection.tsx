@@ -1,7 +1,6 @@
 "use client";
 
 import { ArrowUpRight } from "lucide-react";
-import { motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -19,8 +18,6 @@ import {
 } from "@/content/services";
 import { cn } from "@/utils/Helpers";
 
-const EASE_OUT = [0.22, 1, 0.36, 1] as const;
-
 const TONE_SURFACE: Record<ServiceTone, string> = {
   paper: "bg-paper",
   sand: "bg-sand",
@@ -33,7 +30,6 @@ const PREVIEW_ITEMS: readonly ServiceHoverItem[] = servicesContent.items.map(
     id: item.id,
     src: item.sketch.src,
     alt: item.sketch.alt,
-    caption: item.sketch.caption,
     surfaceClassName: TONE_SURFACE[item.tone],
   }),
 );
@@ -42,8 +38,6 @@ type ServiceRowProps = {
   item: ServiceItem;
   idx: number;
   isDimmed: boolean;
-  reduceMotion: boolean;
-  cursorLabel: string;
   onActivate: (idx: number) => void;
   onDeactivate: () => void;
 };
@@ -52,19 +46,11 @@ function ServiceRow({
   item,
   idx,
   isDimmed,
-  reduceMotion,
-  cursorLabel,
   onActivate,
   onDeactivate,
 }: ServiceRowProps) {
   return (
-    <motion.li
-      initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.55, delay: 0.06 * idx, ease: EASE_OUT }}
-      className="border-b border-line first:border-t"
-    >
+    <li className="border-b border-line first:border-t">
       <Link
         href={item.href}
         onPointerEnter={(event) => {
@@ -76,7 +62,7 @@ function ServiceRow({
         onFocus={() => onActivate(idx)}
         onBlur={onDeactivate}
         className={cn(
-          "group flex flex-col gap-5 py-8 transition-[opacity,background-color] duration-300 ease-out sm:py-10 lg:cursor-none lg:flex-row lg:items-center lg:justify-between lg:gap-10 lg:px-5 lg:py-12 lg:hover:bg-paper/75",
+          "group flex flex-col gap-5 py-8 transition-[opacity,background-color] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] sm:py-10 lg:flex-row lg:items-center lg:justify-between lg:gap-10 lg:px-5 lg:py-12 [@media(hover:hover)_and_(pointer:fine)]:lg:hover:bg-paper/75",
           isDimmed && "lg:opacity-45",
         )}
       >
@@ -85,8 +71,8 @@ function ServiceRow({
             {item.index}
           </span>
 
-          <div className="flex flex-col gap-2 transition-transform duration-300 ease-out lg:group-hover:-translate-x-2">
-            <h3 className="font-display text-[2rem] leading-[1.06] font-normal tracking-[-0.015em] text-ink transition-colors duration-300 group-hover:text-forest sm:text-[2.625rem] lg:text-[3.375rem]">
+          <div className="flex flex-col gap-2 motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-[cubic-bezier(0.23,1,0.32,1)] [@media(hover:hover)_and_(pointer:fine)]:lg:group-hover:-translate-x-1.5">
+            <h3 className="font-display text-[2rem] leading-[1.06] font-normal tracking-[-0.015em] text-ink transition-colors duration-200 group-hover:text-forest sm:text-[2.625rem] lg:text-[3.375rem]">
               {item.title}
             </h3>
             <p className="max-w-[52ch] text-sm leading-[1.6] text-stone sm:text-[0.9375rem]">
@@ -95,7 +81,7 @@ function ServiceRow({
           </div>
         </div>
 
-        <div className="flex items-center justify-between gap-4 transition-transform duration-300 ease-out lg:shrink-0 lg:justify-end lg:gap-6 lg:group-hover:translate-x-2">
+        <div className="flex items-center justify-between gap-4 motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-[cubic-bezier(0.23,1,0.32,1)] lg:shrink-0 lg:justify-end lg:gap-6 [@media(hover:hover)_and_(pointer:fine)]:lg:group-hover:translate-x-1.5">
           <div className="flex flex-col gap-1 lg:items-end lg:text-right">
             <span className="text-sm font-semibold text-ink">
               {item.category}
@@ -107,34 +93,28 @@ function ServiceRow({
 
           <span
             aria-hidden="true"
-            className="inline-flex items-center gap-1.5 rounded-pill border border-line bg-paper px-3.5 py-2 text-xs font-bold tracking-[0.08em] uppercase text-forest transition-colors duration-300 group-hover:border-clay group-hover:bg-clay group-hover:text-paper lg:size-11 lg:justify-center lg:rounded-full lg:p-0"
+            className="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-line bg-paper text-forest transition-colors duration-200 group-hover:border-clay group-hover:bg-clay group-hover:text-paper"
           >
-            <span className="lg:hidden">{cursorLabel}</span>
             <ArrowUpRight className="size-4 shrink-0" />
           </span>
         </div>
 
-        {/* Pratinjau sketsa langsung pada perangkat sentuh/mobile */}
         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[18px] border border-line bg-paper lg:hidden">
           <Image
             src={item.sketch.src}
             alt={item.sketch.alt}
             fill
             unoptimized
-            sizes="(max-width: 1024px) 92vw, 380px"
+            sizes="(max-width: 1024px) 92vw, 368px"
             className="object-cover object-center"
           />
-          <span className="absolute bottom-3 left-3 rounded-pill border border-line/90 bg-paper/92 px-3 py-1 text-[0.6875rem] font-bold tracking-[0.12em] uppercase text-forest backdrop-blur-sm">
-            {item.sketch.caption}
-          </span>
         </div>
       </Link>
-    </motion.li>
+    </li>
   );
 }
 
 export function ServicesSection() {
-  const prefersReducedMotion = Boolean(useReducedMotion());
   const [modal, setModal] = useState({ active: false, index: 0 });
 
   const handleActivate = (idx: number) => {
@@ -149,22 +129,11 @@ export function ServicesSection() {
     <section
       id={servicesContent.id}
       aria-labelledby="services-heading"
-      className="relative border-t border-line bg-sand/35 py-20 sm:py-24 lg:py-[120px]"
+      className="relative scroll-mt-24 border-t border-line bg-sand/35 py-20 sm:py-24 lg:py-32"
     >
       <Container className="flex flex-col gap-12 lg:gap-16">
-        <motion.div
-          initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 0.6, ease: EASE_OUT }}
-          className="grid grid-cols-1 items-end gap-8 lg:grid-cols-12 lg:gap-12"
-        >
-          <div className="flex flex-col gap-5 lg:col-span-7">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.167em] text-clay">
-              <span aria-hidden className="size-2 rounded-full bg-clay" />
-              <span>{servicesContent.eyebrow}</span>
-            </p>
-
+        <div className="grid grid-cols-1 items-end gap-8 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-7">
             <h2
               id="services-heading"
               className="font-display text-[2.5rem] leading-[1.04] font-normal tracking-[-0.02em] text-ink sm:text-[3.25rem] xl:text-[3.75rem]"
@@ -177,7 +146,7 @@ export function ServicesSection() {
           </div>
 
           <div className="flex flex-col items-start gap-5 lg:col-span-5 lg:items-end lg:text-right">
-            <p className="max-w-[44ch] text-base leading-[1.68] text-ink/75">
+            <p className="max-w-[44ch] text-base leading-[1.68] text-ink/80">
               {servicesContent.description}
             </p>
             <ButtonLink
@@ -188,7 +157,7 @@ export function ServicesSection() {
               {servicesContent.cta.label}
             </ButtonLink>
           </div>
-        </motion.div>
+        </div>
 
         <ul
           aria-label={servicesContent.listLabel}
@@ -201,8 +170,6 @@ export function ServicesSection() {
               item={item}
               idx={idx}
               isDimmed={modal.active && modal.index !== idx}
-              reduceMotion={prefersReducedMotion}
-              cursorLabel={servicesContent.cursorLabel}
               onActivate={handleActivate}
               onDeactivate={handleDeactivate}
             />
@@ -214,7 +181,6 @@ export function ServicesSection() {
         items={PREVIEW_ITEMS}
         active={modal.active}
         index={modal.index}
-        cursorLabel={servicesContent.cursorLabel}
       />
     </section>
   );

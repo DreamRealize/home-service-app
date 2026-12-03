@@ -6,14 +6,16 @@ import type { ComponentProps, ReactNode } from "react";
 import { cn } from "@/utils/Helpers";
 
 const buttonVariants = cva(
-  "group inline-flex w-fit cursor-pointer items-center justify-center gap-2.5 rounded-pill px-7 py-4 text-[0.9375rem] leading-none font-semibold transition-[color,background-color,border-color,transform] duration-200 ease-out active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50",
+  "group inline-flex w-fit cursor-pointer items-center justify-center gap-2.5 rounded-pill px-7 py-4 text-[0.9375rem] leading-none font-semibold transition-[color,background-color,border-color,transform] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
-        primary: "bg-clay text-white hover:bg-clay/90",
-        ghost: "border border-ink bg-transparent text-ink hover:bg-ink/5",
+        primary:
+          "bg-clay text-white [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#b55526]",
+        ghost:
+          "border border-ink bg-transparent text-ink [@media(hover:hover)_and_(pointer:fine)]:hover:bg-ink/5",
         ghostLight:
-          "border border-paper/80 bg-transparent text-paper backdrop-blur-[2px] hover:border-paper hover:bg-paper/10",
+          "border border-paper/80 bg-transparent text-paper backdrop-blur-[2px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-paper [@media(hover:hover)_and_(pointer:fine)]:hover:bg-paper/10",
       },
     },
     defaultVariants: {

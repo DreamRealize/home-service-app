@@ -6,10 +6,9 @@ import { projectsContent } from "@/content/projects";
 import { ProjectsSection } from "./ProjectsSection";
 
 describe("ProjectsSection", () => {
-  it("merender eyebrow, judul utama, tombol semua proyek, dan kelima proyek pilihan", () => {
+  it("merender judul utama, tombol CTA portofolio, dan kelima proyek pilihan", () => {
     render(<ProjectsSection />);
 
-    expect(screen.getByText(projectsContent.eyebrow)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: projectsContent.heading }),
     ).toBeInTheDocument();

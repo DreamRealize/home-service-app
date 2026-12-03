@@ -6,26 +6,19 @@ import { statsContent } from "@/content/stats";
 import { StatsSection } from "./StatsSection";
 
 describe("StatsSection", () => {
-  it("merender eyebrow, judul, pilar nilai, dan rating klien", () => {
+  it("merender judul dan ringkasan rekam jejak studio", () => {
     render(<StatsSection />);
 
-    expect(screen.getByText(statsContent.eyebrow)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: statsContent.heading }),
     ).toBeInTheDocument();
-    expect(screen.getByText(statsContent.rating.score)).toBeInTheDocument();
-    expect(screen.getByText(statsContent.rating.caption)).toBeInTheDocument();
-
-    for (const pillar of statsContent.pillars) {
-      expect(screen.getByText(pillar.label)).toBeInTheDocument();
-    }
+    expect(screen.getByText(statsContent.lead)).toBeInTheDocument();
   });
 
-  it("merender keempat metrik ledger beserta indeks dan deskripsinya", () => {
+  it("merender keempat metrik utama beserta angka dan deskripsinya", () => {
     render(<StatsSection />);
 
     for (const item of statsContent.items) {
-      expect(screen.getByText(item.index)).toBeInTheDocument();
       expect(
         screen.getByRole("heading", { name: item.title }),
       ).toBeInTheDocument();

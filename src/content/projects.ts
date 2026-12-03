@@ -14,10 +14,9 @@ export type ProjectItem = {
 
 export const projectsContent = {
   id: "proyek",
-  eyebrow: "Proyek Pilihan",
-  heading: "Karya yang berbicara.",
+  heading: "Lima hunian yang telah kami serah-terimakan.",
   cta: {
-    label: "Semua proyek",
+    label: "Minta portofolio lengkap",
     href: "/#kontak",
   },
   featuredRow: [

@@ -6,10 +6,9 @@ import { houseStylesContent } from "@/content/houseStyles";
 import { HouseStylesSection } from "./HouseStylesSection";
 
 describe("HouseStylesSection", () => {
-  it("merender eyebrow, judul utama, deskripsi, dan keenam gaya rumah", () => {
+  it("merender judul utama, deskripsi, dan keenam gaya rumah", () => {
     render(<HouseStylesSection />);
 
-    expect(screen.getByText(houseStylesContent.eyebrow)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: houseStylesContent.heading.full }),
     ).toBeInTheDocument();

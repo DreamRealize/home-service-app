@@ -47,7 +47,7 @@ export function HeroSection() {
         >
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 z-10 bg-linear-to-b from-ink/65 via-ink/20 to-ink/88"
+            className="pointer-events-none absolute inset-0 z-10 bg-linear-to-b from-ink/60 via-ink/20 to-ink/88"
           />
           <div
             aria-hidden
@@ -55,13 +55,9 @@ export function HeroSection() {
           />
 
           <Container className="relative z-20 mt-auto flex flex-col gap-7 pt-36 pb-12 sm:gap-8 sm:pb-16 lg:pb-20">
-            <p className="text-[0.8125rem] font-bold uppercase tracking-[0.19em] text-clay-soft motion-safe:animate-hero-reveal">
-              {heroContent.eyebrow}
-            </p>
-
             <h1
               id="hero-heading"
-              className="type-hero max-w-[13ch] text-paper motion-safe:animate-hero-reveal [animation-delay:90ms]"
+              className="type-hero max-w-[14ch] text-paper motion-safe:animate-hero-reveal"
             >
               {heroContent.headlineLines.map((line) => (
                 <span key={line} className="block">
@@ -70,8 +66,8 @@ export function HeroSection() {
               ))}
             </h1>
 
-            <div className="flex flex-col gap-8 motion-safe:animate-hero-reveal [animation-delay:180ms] lg:flex-row lg:items-end lg:justify-between">
-              <p className="max-w-[520px] text-base leading-[1.55] text-paper-muted sm:text-lg">
+            <div className="flex flex-col gap-8 motion-safe:animate-hero-reveal [animation-delay:110ms] lg:flex-row lg:items-end lg:justify-between">
+              <p className="max-w-[520px] text-base leading-[1.6] text-paper-muted sm:text-lg">
                 {heroContent.subcopy}
               </p>
 

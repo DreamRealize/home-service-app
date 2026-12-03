@@ -6,10 +6,9 @@ import { servicesContent } from "@/content/services";
 import { ServicesSection } from "./ServicesSection";
 
 describe("ServicesSection", () => {
-  it("merender eyebrow, judul utama, deskripsi, dan seluruh item layanan", () => {
+  it("merender judul utama, deskripsi, dan seluruh item layanan", () => {
     render(<ServicesSection />);
 
-    expect(screen.getByText(servicesContent.eyebrow)).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { name: servicesContent.heading.full }),
     ).toBeInTheDocument();

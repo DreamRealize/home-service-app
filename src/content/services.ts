@@ -12,22 +12,19 @@ export type ServiceItem = {
   readonly sketch: {
     readonly src: string;
     readonly alt: string;
-    readonly caption: string;
   };
 };
 
 export const servicesContent = {
   id: "layanan",
-  eyebrow: "Layanan Kami",
   heading: {
-    lead: "Satu studio untuk setiap fase",
-    accent: "hunian impian Anda.",
-    full: "Satu studio untuk setiap fase hunian impian Anda.",
+    lead: "Empat layanan dalam",
+    accent: "satu garis koordinasi.",
+    full: "Empat layanan dalam satu garis koordinasi.",
   },
   description:
-    "Arahkan kursor pada setiap layanan untuk melihat sketsa kerja arsitektural kami. Setiap tahap terintegrasi dalam satu tim yang menjaga detail dan anggaran tetap terkendali.",
+    "Pilih tahap yang Anda butuhkan atau percayakan keseluruhan proses dari studi lahan hingga bangunan siap dihuni.",
   listLabel: "Daftar layanan Arkadia",
-  cursorLabel: "Lihat",
   cta: {
     label: "Diskusikan kebutuhan proyek",
     href: "/#kontak",
@@ -46,7 +43,6 @@ export const servicesContent = {
       sketch: {
         src: "/images/service-architecture-sketch.svg",
         alt: "Sketsa elevasi arsitektur vila tropis modern Arkadia lengkap dengan garis dimensi dan proyeksi atap",
-        caption: "Elevasi & Studi Massa",
       },
     },
     {
@@ -55,14 +51,13 @@ export const servicesContent = {
       title: "Konstruksi & Bangun",
       category: "Struktur & Eksekusi",
       summary:
-        "Pelaksanaan pembangunan menyeluruh dengan pengawasan insinyur sipil, kontrol mutu material presisi, dan laporan progres mingguan.",
+        "Pelaksanaan pembangunan menyeluruh dengan pengawasan insinyur sipil, kontrol mutu material harian, dan laporan progres mingguan.",
       deliverable: "RAB Terbuka · Garansi Struktur",
       href: "/#kontak",
       tone: "sand",
       sketch: {
         src: "/images/service-construction-sketch.svg",
         alt: "Sketsa potongan struktur bangunan Arkadia memperlihatkan pondasi tapak, balok beton bertulang, dan tangga kantilever",
-        caption: "Potongan Struktur A–A",
       },
     },
     {
@@ -78,7 +73,6 @@ export const servicesContent = {
       sketch: {
         src: "/images/service-interior-sketch.svg",
         alt: "Sketsa perspektif interior ruang keluarga Arkadia dengan bukaan melengkung, kredenza kayu jati, dan pencahayaan hangat",
-        caption: "Perspektif Ruang & Material",
       },
     },
     {
@@ -94,7 +88,6 @@ export const servicesContent = {
       sketch: {
         src: "/images/service-renovation-sketch.svg",
         alt: "Sketsa studi renovasi adaptif Arkadia memadukan struktur eksisting dengan ekstensi paviliun kaca dan skylight baru",
-        caption: "Studi Ekstensi & Skylight",
       },
     },
   ] satisfies readonly ServiceItem[],

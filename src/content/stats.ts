@@ -1,7 +1,5 @@
-export type StatPillarIcon = "precision" | "integrated" | "warranty";
-
 export type StatItem = {
-  readonly index: string;
+  readonly id: string;
   readonly value: number;
   readonly suffix?: string;
   readonly title: string;
@@ -9,27 +7,13 @@ export type StatItem = {
   readonly featured?: boolean;
 };
 
-export type StatPillar = {
-  readonly id: StatPillarIcon;
-  readonly label: string;
-};
-
 export const statsContent = {
   id: "rekam-jejak",
-  eyebrow: "REKAM JEJAK · 2010–2025",
-  heading: "Angka yang lahir dari disiplin lapangan.",
-  pillars: [
-    { id: "precision", label: "Presisi Desain" },
-    { id: "integrated", label: "Desain & Bangun" },
-    { id: "warranty", label: "Garansi 10 Thn" },
-  ] satisfies readonly StatPillar[],
-  rating: {
-    score: "4.9 / 5.0",
-    caption: "dari 140+ pemilik rumah",
-  },
+  heading: "Lima belas tahun praktik di lapangan.",
+  lead: "Tercatat sejak 2010 dari rumah tinggal, villa, dan ruang komersial di dua belas kota Indonesia.",
   items: [
     {
-      index: "01",
+      id: "proyek-terbangun",
       value: 320,
       suffix: "+",
       title: "Proyek terbangun",
@@ -37,24 +21,24 @@ export const statsContent = {
       featured: true,
     },
     {
-      index: "02",
+      id: "praktik-studio",
       value: 15,
       suffix: "thn",
       title: "Praktik arsitektur",
-      description: "Studio desain & konstruksi terpadu sejak 2010.",
+      description: "Studio desain dan konstruksi terpadu sejak 2010.",
     },
     {
-      index: "03",
+      id: "tim-in-house",
       value: 48,
       title: "Tim in-house",
-      description: "Arsitek berlisensi IAI, sipil, dan pengawas lapangan.",
+      description: "Arsitek berlisensi IAI, insinyur sipil, dan pengawas lapangan.",
     },
     {
-      index: "04",
+      id: "tepat-waktu",
       value: 98,
       suffix: "%",
-      title: "Tepat waktu & anggaran",
-      description: "Kontrak transparan dengan garansi struktur 10 tahun.",
+      title: "Tepat jadwal & anggaran",
+      description: "Kontrak terbuka disertai garansi struktur 10 tahun.",
     },
   ] satisfies readonly StatItem[],
 } as const;

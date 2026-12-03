@@ -42,7 +42,7 @@ export function MobileNavMenu({ id, isOpen, onClose }: MobileNavMenuProps) {
               key={item.href}
               href={item.href}
               onClick={onClose}
-              className="py-1 text-lg font-medium text-paper/90 transition-colors hover:text-clay-soft"
+              className="flex min-h-11 items-center text-lg font-medium text-paper/90 transition-colors duration-150 hover:text-clay-soft"
             >
               {item.label}
             </Link>

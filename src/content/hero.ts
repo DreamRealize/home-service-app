@@ -1,12 +1,11 @@
 export const heroContent = {
-  eyebrow: "STUDIO ARSITEKTUR · DESAIN · BANGUN",
   headlineLines: [
-    "Rumah impian,",
+    "Hunian modern,",
     "dirancang & dibangun",
-    "dengan presisi.",
+    "untuk iklim tropis.",
   ],
   subcopy:
-    "Dari konsep, gambar kerja, hingga serah terima kunci — satu tim untuk hunian, villa, dan properti komersial Anda.",
+    "Dari studi lahan, gambar kerja, hingga serah terima kunci — satu tim arsitek dan insinyur untuk rumah tinggal, villa, dan ruang komersial.",
   primaryCta: {
     label: "Konsultasi Gratis",
     href: "/#kontak",

@@ -14,14 +14,13 @@ export type HouseStyleItem = {
 
 export const houseStylesContent = {
   id: "gaya-rumah",
-  eyebrow: "Gaya Rumah",
   heading: {
     line1: "Pilih karakter",
     line2: "rumah Anda.",
     full: "Pilih karakter rumah Anda.",
   },
   description:
-    "Enam gaya populer yang bisa disesuaikan dengan lahan, iklim tropis, dan anggaran Anda.",
+    "Setiap bahasa arsitektur kami sesuaikan ulang dengan orientasi matahari, luas lahan, dan anggaran Anda.",
   accordionLabel: "Pilihan gaya arsitektur rumah Arkadia",
   items: [
     {
@@ -41,7 +40,7 @@ export const houseStylesContent = {
       id: "industrial",
       index: "02",
       title: "Industrial",
-      description: "Beton ekspos, aksen baja hitam, dan pencahayaan dramatis.",
+      description: "Beton ekspos, aksen baja hitam, dan pencahayaan terarah.",
       ctaLabel: "Lihat desain Industrial",
       href: "/#kontak",
       image: {
@@ -89,7 +88,7 @@ export const houseStylesContent = {
       id: "klasik-modern",
       index: "06",
       title: "Klasik Modern",
-      description: "Proporsi simetris, profil elegan, dan berwibawa sepanjang masa.",
+      description: "Proporsi simetris, profil tenang, dan detail berwibawa.",
       ctaLabel: "Lihat desain Klasik Modern",
       href: "/#kontak",
       image: {
